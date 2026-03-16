@@ -1,0 +1,11 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K1:15:06 AM [express] serving on port 5000
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+1:15:18 AM [express] GET /api/cookie-status 200 in 2ms :: {"hasValidCookie":true,"timeLeft":85912,"hoursLeft":23.9}
+1:15:38 AM [express] GET /api/cookie-status 200 in 1ms :: {"hasValidCookie":true,"timeLeft":85892,"hoursLeft":23.9}
+1:19:59 AM [express] POST /api/send-otp 200 in 367ms :: {"success":true,"message":"Đã gửi mã xác nhận về email nhayycte742@gmail.com thành công!"}
+1:23:19 AM [express] GET /api/cookie-status 200 in 0ms :: {"hasValidCookie":true,"timeLeft":85431,"hoursLeft":23.7}

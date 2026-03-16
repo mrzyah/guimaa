@@ -1,0 +1,8 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K1:25:44 AM [express] serving on port 5000
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+1:33:53 AM [express] POST /api/send-otp 200 in 365ms :: {"success":true,"message":"Đã gửi mã xác nhận về email nhayycte742@gmail.com thành công!"}
